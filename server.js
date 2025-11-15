@@ -2,7 +2,6 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
-
 import studentRoute from "./routes/studentRoute.js";
 
 
@@ -13,8 +12,7 @@ connectDB();
 app.use(cors());
 app.use(express.json());
 
-// app.use("/api/auth", authRoutes);
-// app.use("/api/project", projectRoutes);
+
 
 
 // app.use("/api/StudentFrom" ,  )
