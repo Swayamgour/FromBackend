@@ -1,0 +1,127 @@
+# ===========================
+# Node.js
+# ===========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log
+
+# PIDs
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+
+# Build output
+dist/
+build/
+tmp/
+temp/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+lib-cov
+
+
+# ===========================
+# React Native + Expo
+# ===========================
+
+.expo/
+.expo-shared/
+.expo/web-build/
+web-build/
+
+# Metro Bundler cache
+.expo/packager-info.json
+.expo/*.json
+.expo/*.tmp
+
+# React Native Android
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+android/.cxx/
+
+# React Native iOS
+ios/Pods/
+ios/build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcworkspace
+DerivedData/
+*.xcuserdatad
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Bundle files
+*.jsbundle
+*.map
+
+# Misc
+*.swp
+*.swo
+
+
+# ===========================
+# VSCode
+# ===========================
+
+.vscode/
+.history/
+
+
+# ===========================
+# OS Files
+# ===========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.cache/
+
+
+# ===========================
+# Optional
+# ===========================
+
+# Ignore uploads if needed
+uploads/
